@@ -55,6 +55,8 @@ I was able to add and assign the provided licenses at the start of this lab:
 
 ![image](https://github.com/user-attachments/assets/6145ce1e-0294-492a-be9f-dc77e61ab85e)
 
+![image](https://github.com/user-attachments/assets/821dae5a-1bb2-4872-a60c-207c4a5d0f85)
+
 
 ## Other issues
 
