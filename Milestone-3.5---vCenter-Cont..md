@@ -47,3 +47,10 @@ Add our group the Administrators group in SSO:
 Now we are able to login using our AD credentials:
 
 ![image](https://github.com/user-attachments/assets/0c7d069b-6803-4198-9ec9-20c353043c28)
+
+
+## Licenses
+
+I was able to add and assign the provided licenses at the start of this lab:
+
+![image](https://github.com/user-attachments/assets/6145ce1e-0294-492a-be9f-dc77e61ab85e)
