@@ -54,3 +54,11 @@ Now we are able to login using our AD credentials:
 I was able to add and assign the provided licenses at the start of this lab:
 
 ![image](https://github.com/user-attachments/assets/6145ce1e-0294-492a-be9f-dc77e61ab85e)
+
+
+## Other issues
+
+I didn't have an issue with integrating AD and vCenter, because I checked my Date & Time match on both. Here is a good resources for that:
+
+- https://blog.ukotic.net/2020/08/20/configure-ntp-time-source-on-vcenter-server-7-vcsa/
+- https://serverfault.com/questions/294787/how-do-i-force-sync-the-time-on-windows-workstation-or-server
