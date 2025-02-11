@@ -4,3 +4,4 @@ Welcome to my SYS-480 wiki!
 * [[Milestone 2 - AD]]
 * [[Milestone 3 - vCenter]]
 * [[Milestone 3.5 - vCenter Cont.]]
+* [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
