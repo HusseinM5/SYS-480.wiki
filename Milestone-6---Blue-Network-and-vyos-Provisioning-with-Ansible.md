@@ -49,7 +49,7 @@ ansible vyos -m ping -i fw-blue1.txt --user vyos --ask-pass
 
 ## 6.4 Vyos Configurations
 
-First I got a copy of `/config/config.boot` from the vyos system, similar to Devin's video I called "config.boot.j2" which can be found [here](). This is a modified version that only works based on the variables in `fw-blue1.txt`
+First I got a copy of `/config/config.boot` from the vyos system, similar to Devin's video I called "config.boot.j2" which can be found [here](https://github.com/HusseinM5/SYS-480/blob/main/ansible/vyos/config.boot.j2). This is a modified version that only works based on the variables in `fw-blue1.txt`
 
 Next is to create the playbook which was taken from Devin's video:
 
