@@ -6,3 +6,4 @@ Welcome to my SYS-480 wiki!
 * [[Milestone 3.5 - vCenter Cont.]]
 * [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
 * [[Milestone 5 - 480 Utils]]
+* [[Milestone 6 - Blue Network and vyos Provisioning with Ansible]]
