@@ -66,3 +66,12 @@ Run the playbook:
 Get-IP After:
 
 ![image](https://github.com/user-attachments/assets/cf9eafce-1f79-43cd-a2af-034c617144ff)
+
+## Troubleshooting 
+
+I had an issue with hashing the password, it seems `passlib` was not installed so I had to run the following commands to get the playbook to work:
+
+```
+$ sudo apt-get install python3-pip
+$ pip3 install passlib
+```
