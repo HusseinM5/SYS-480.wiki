@@ -9,3 +9,4 @@ Welcome to my SYS-480 wiki!
 * [[Milestone 6 - Blue Network and vyos Provisioning with Ansible]]
 * [[Milestone 7 - Deploying & Post Provisioning of BlueX Linux Servers]]
 * [[Milestone 8 - SIEM Provisioning]]
+* [[Milestone 9 - Blue1.local]]
